@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KhmerShop - ហាងលក់ទំនិញអនឡាញនៅកម្ពុជា">
+  <title>KhmerShop | ហាងលក់ទំនិញអនឡាញ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="KhmerShop home">
+        <span class="brand-mark">K</span>
+        <span>Khmer<span>Shop</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="#home">ទំព័រដើម</a>
+        <a href="#products">ផលិតផល</a>
+        <a href="#categories">ប្រភេទ</a>
+        <a href="#contact">ទំនាក់ទំនង</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" aria-label="ស្វែងរក">⌕</button>
+        <button class="icon-button cart-button" type="button" aria-label="កន្ត្រកទំនិញ">
+          <span>♧</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+      <button class="menu-button" type="button" aria-label="បើកម៉ឺនុយ" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">បញ្ចុះតម្លៃរហូតដល់ ៥០%</span>
+          <h1>ទំនិញគ្រប់ប្រភេទ<br><em>តម្លៃសមរម្យ</em></h1>
+          <p>ស្វែងរកផលិតផលស្អាតៗ និងរឿងថ្មីៗ ដែលបានជ្រើសរើសដោយយកចិត្តទុកដាក់ សម្រាប់សមាជិកគ្រួសារនីមួយៗ។</p>
+          <a class="primary-button" href="#products">ទិញឥឡូវនេះ <span>→</span></a>
+        </div>
+        <div class="hero-visual" aria-label="ផលិតផលពេញនិយម">
+          <div class="hero-badge"><strong>HOT</strong><span>ប្រចាំសប្តាហ៍</span></div>
+          <div class="hero-ring">
+            <div class="shoe">
+              <span class="shoe-upper"></span>
+              <span class="shoe-sole"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">ប្រភេទផលិតផល</span>
+            <h2>ទិញតាមប្រភេទ</h2>
+          </div>
+          <a href="#products">មើលទាំងអស់ <span>→</span></a>
+        </div>
+        <div class="category-grid">
+          <button class="category-card category-fashion" data-category="fashion" type="button">
+            <span class="category-icon">👕</span>
+            <strong>សម្លៀកបំពាក់</strong>
+            <small>១២០+ ផលិតផល</small>
+          </button>
+          <button class="category-card category-electronics" data-category="electronics" type="button">
+            <span class="category-icon">🎧</span>
+            <strong>អេឡិចត្រូនិក</strong>
+            <small>៨៥+ ផលិតផល</small>
+          </button>
+          <button class="category-card category-beauty" data-category="beauty" type="button">
+            <span class="category-icon">💄</span>
+            <strong>សម្អាង</strong>
+            <small>៩៦+ ផលិតផល</small>
+          </button>
+          <button class="category-card category-home" data-category="home" type="button">
+            <span class="category-icon">🏠</span>
+            <strong>ផ្ទះ និងសម្ភារៈ</strong>
+            <small>៧២+ ផលិតផល</small>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">ផលិតផលពេញនិយម</span>
+            <h2>ផលិតផលថ្មីៗ</h2>
+          </div>
+          <div class="filter-tabs" aria-label="Filter products">
+            <button class="filter active" type="button" data-filter="all">ទាំងអស់</button>
+            <button class="filter" type="button" data-filter="fashion">សម្លៀកបំពាក់</button>
+            <button class="filter" type="button" data-filter="electronics">អេឡិចត្រូនិក</button>
+            <button class="filter" type="button" data-filter="beauty">សម្អាង</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="promo">
+      <div class="container promo-grid">
+        <div>
+          <span class="section-kicker">ផ្តល់ជូនពិសេស</span>
+          <h2>បញ្ចុះតម្លៃរហូតដល់ ៣០%</h2>
+          <p>សម្រាប់ការបញ្ជាទិញលើសពី $50</p>
+          <a class="primary-button light" href="#products">មើលផ្តល់ជូន <span>→</span></a>
+        </div>
+        <div class="promo-art" aria-hidden="true">
+          <span class="gift gift-one">🎁</span>
+          <span class="gift gift-two">⭐</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#"><span class="brand-mark">K</span><span>Khmer<span>Shop</span></span></a>
+        <p>រកទិញទំនិញប្រកបដោយគុណភាព បញ្ចេញដោយទំនុកចិត្ត។</p>
+      </div>
+      <div><strong>ហាង</strong><a href="#products">ផលិតផលថ្មី</a><a href="#categories">ប្រភេទ</a></div>
+      <div><strong>ជំនួយ</strong><a href="#">ការដឹកជញ្ជូន</a><a href="#">ការប្ដូរទំនិញ</a></div>
+      <div><strong>ទំនាក់ទំនង</strong><a href="tel:+85512345678">+855 12 345 678</a><a href="mailto:hello@khmershop.com">hello@khmershop.com</a></div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">បានបន្ថែមទៅកន្ត្រក</div>
+  <script src="script.js"></script>
+</body>
+</html>
